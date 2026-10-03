@@ -86,5 +86,5 @@ The discrete formulation is recovered exactly when the number of bins is zero.
 
 ## More detail
 
-- The [API reference](https://ghoniem.github.io/RadCluster/) has a page on each of these subjects, with links to the classes.
+- The [API reference](https://github.com/Ghoniem/RadCluster#10-documentation) has a page on each of these subjects, with links to the classes.
 - The [README](https://github.com/Ghoniem/RadCluster#2-methodology) describes the cascade source, the transport model, the reaction kernels and the energetics.
