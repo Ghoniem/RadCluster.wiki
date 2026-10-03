@@ -9,7 +9,7 @@ RadCluster is a simulation suite for the cluster dynamics of radiation-induced d
 - [Source code and README](https://github.com/Ghoniem/RadCluster)
 - [Releases](https://github.com/Ghoniem/RadCluster/releases)
 - [Issues](https://github.com/Ghoniem/RadCluster/issues)
-- [API reference (Doxygen)](https://ghoniem.github.io/RadCluster/)
+- [API reference (Doxygen)](https://github.com/Ghoniem/RadCluster#10-documentation)
 - [Container image](https://github.com/Ghoniem/RadCluster/pkgs/container/radcluster)
 
 ## Pages
