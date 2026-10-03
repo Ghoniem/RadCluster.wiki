@@ -24,7 +24,7 @@ In the `active_window` mode the number of threads is selected automatically. Set
 
 For the GMRES path the Jacobian has the structure $J = T + U V^T$:
 
-- $T$ is banded, with half-bandwidth $\max(2\,i_{\rm mobile},\, 2\,v_{\rm mobile}) + 1$
+- $T$ is banded, with half-bandwidth $\max(2 i_{\rm mobile},  2 v_{\rm mobile}) + 1$
 - $U V^T$ is a correction of rank $r = i_{\rm mobile} + v_{\rm mobile}$, which comes from the coupling of the mobile species
 
 The Woodbury preconditioner exploits this structure exactly. It uses a LAPACK banded factorization for $T$ and a dense factorization of the $r \times r$ Schur complement.
