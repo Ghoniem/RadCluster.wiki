@@ -31,23 +31,22 @@ Issues and pull requests are welcome. A change that touches reaction kernels or 
 
 ## Building the API reference
 
-The API reference is generated with Doxygen from the folder `doxygen/` of the repository. It is not hosted online: build it locally as described below and in the [Documentation section of the README](https://github.com/Ghoniem/RadCluster#10-documentation).
+The API reference is generated with Doxygen from the folder `docs/doxygen/` of the repository. It is not hosted online: build it locally as described below and in the [Documentation section of the README](https://github.com/Ghoniem/RadCluster#10-documentation). The workflow `.github/workflows/documentation.yml` also builds it on each push to `main` and keeps the HTML as a workflow artifact.
 
-To build it locally (Doxygen and Graphviz are required):
+To build it locally (Doxygen 1.9 or later and Python 3 are required), run from the repository root:
 
 ```bash
-cd doxygen
-doxygen Doxyfile
+doxygen docs/doxygen/Doxyfile
 ```
 
-The pages are written to `doxygen/HTML/`. Open `doxygen/HTML/index.html` in a browser.
+The pages are written to `docs/doxygen/build/html/`. Open `docs/doxygen/build/html/index.html` in a browser.
 
 | Path | Content |
 |---|---|
-| `doxygen/Doxyfile` | the Doxygen configuration |
-| `doxygen/dox/mainPage.dox` | the main page |
-| `doxygen/dox/Core/`, `Materials/`, `Solver/`, `IO/`, `Verification/` | the pages of each module |
-| `doxygen/dox/external/` | the pages on SUNDIALS, the container image and the Hoffman2 cluster |
+| `docs/doxygen/Doxyfile` | the Doxygen configuration |
+| `docs/doxygen/mainpage.md` | the main page |
+| `docs/doxygen/markdown_math_filter.py` | converts the equations of `radcluster_code/CLAUDE.md` into Doxygen formulas during the build |
+| `docs/doxygen/README.md` | what the reference covers and how it is published |
 
 ## Releases
 
