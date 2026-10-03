@@ -17,4 +17,4 @@
 
 **Links**
 - [Source code](https://github.com/Ghoniem/RadCluster)
-- [API reference](https://ghoniem.github.io/RadCluster/)
+- [API reference](https://github.com/Ghoniem/RadCluster#10-documentation)
