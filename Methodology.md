@@ -6,7 +6,7 @@ This page summarizes the formulation. The full derivation is in the framework ma
 
 For every tracked cluster species $a$ the code integrates
 
-$$\frac{dc_a}{dt} = G_a + \sum_r S_{ar}\,J_r(c) - D_a\,c_a$$
+$$\frac{dc_a}{dt} = G_a + \sum_r S_{ar} J_r(c) - D_a c_a$$
 
 | Symbol | Meaning |
 |---|---|
@@ -24,7 +24,7 @@ The master equation is not written by hand for each material. A material is decl
 
 A cluster is identified by the four-tuple $\sigma = (\chi, n, p, c)$:
 
-- $\chi \in \{-1, +1\}$ is the polarity: vacancy type or interstitial type
+- $\chi \in \lbrace -1, +1 \rbrace$ is the polarity: vacancy type or interstitial type
 - $n$ is the size
 - $p$ is the population, for example glissile ½⟨111⟩ loops, sessile ⟨100⟩ loops or bulk cavities
 - $c$ is the composition of trapped solutes
@@ -74,7 +74,7 @@ Two independent reductions keep the system tractable at engineering doses.
 
 Sizes up to $i_{\rm discrete}$ (and $v_{\rm discrete}$ for vacancies) keep one ODE per size. Larger sizes are grouped into logarithmic bins $\mathcal{B}_k$ that carry $P$ moments each:
 
-$$\mu_k^{(0)} = \sum_{n \in \mathcal{B}_k} c_n, \qquad \mu_k^{(1)} = \sum_{n \in \mathcal{B}_k} n\,c_n, \qquad \mu_k^{(2)} = \sum_{n \in \mathcal{B}_k} n^2 c_n$$
+$$\mu_k^{(0)} = \sum_{n \in \mathcal{B}_k} c_n, \qquad \mu_k^{(1)} = \sum_{n \in \mathcal{B}_k} n c_n, \qquad \mu_k^{(2)} = \sum_{n \in \mathcal{B}_k} n^2 c_n$$
 
 | `shape_function` | $P$ | Closure |
 |---|---|---|
