@@ -31,7 +31,7 @@ Issues and pull requests are welcome. A change that touches reaction kernels or 
 
 ## Building the API reference
 
-The API reference is generated with Doxygen from the folder `doxygen/` of the repository. A workflow builds it and publishes it at <https://ghoniem.github.io/RadCluster/> on each push to `main`.
+The API reference is generated with Doxygen from the folder `doxygen/` of the repository. It is not hosted online: build it locally as described below and in the [Documentation section of the README](https://github.com/Ghoniem/RadCluster#10-documentation).
 
 To build it locally (Doxygen and Graphviz are required):
 
